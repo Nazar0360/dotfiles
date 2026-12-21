@@ -50,8 +50,6 @@ if [[ "$_zsh_os_family" == debian ]]; then
     plugins+=(debian)
 fi
 
-fpath=("$HOME/.local/share/zsh/site-functions" $fpath)
-
 source "$ZSH/oh-my-zsh.sh"
 
 if [[ -n $SSH_CONNECTION ]]; then
