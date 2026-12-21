@@ -141,13 +141,22 @@ include "%L"
 <Multi_key> <z> <s> : "​"
 
 # --------------------
-# Lotta math
+# Lotta math symbols
 # --------------------
 <Multi_key> <less> <exclam> <greater>           : "≸"  U2278
 <Multi_key> <plus> <less>                       : "≪"  U226A
 <Multi_key> <plus> <greater>                    : "≫"  U226B
 <Multi_key> <3> <greater>                       : "⋙"  U22D9
 <Multi_key> <3> <less>                          : "⋘"  U22D8
+<Multi_key> <e> <o>                             : "∈"  U2208
+<Multi_key> <slash> <e> <o>                     : "∉"  U2209
+<Multi_key> <braceleft> <parenleft>             : "⊂"  U2282
+<Multi_key> <braceleft> <parenright>            : "⊃"  U2283
+<Multi_key> <exclam> <braceleft> <parenleft>    : "⊄"  U2284
+<Multi_key> <braceleft> <equal> <parenleft>     : "⊆"  U2286
+<Multi_key> <braceleft> <equal> <parenright>    : "⊇"  U2287
+<Multi_key> <braceleft> <asciicircum>           : "∩"  U2229
+<Multi_key> <braceleft> <U>                     : "∪"  U222A
 <Multi_key> <n> <i>                             : "∋"  U220B
 <Multi_key> <slash> <n> <i>                     : "∌"  U220C
 <Multi_key> <equal> <question>                  : "≟"  U225f
