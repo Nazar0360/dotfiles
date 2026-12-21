@@ -1,0 +1,9 @@
+[user]
+    email = 83352561+Nazar0360@users.noreply.github.com
+    name = Nazar0360
+[credential]
+    helper = /usr/local/bin/git-credential-manager
+[credential "https://dev.azure.com"]
+    useHttpPath = true
+[init]
+    defaultBranch = main

@@ -1,0 +1,222 @@
+# Credit to some of these: https://github.com/rrthomas/pointless-xcompose
+include "%L"
+
+# --------------------
+# Lowercase Cyrillic
+# --------------------
+<Multi_key> <Cyrillic_a>                <apostrophe> : "а́"
+<Multi_key> <Cyrillic_be>               <apostrophe> : "б́"
+<Multi_key> <Cyrillic_ve>               <apostrophe> : "в́"
+<Multi_key> <Cyrillic_ghe>              <apostrophe> : "ѓ"
+<Multi_key> <Ukrainian_ghe_with_upturn> <apostrophe> : "ґ́"
+<Multi_key> <Cyrillic_de>               <apostrophe> : "д́"
+<Multi_key> <Cyrillic_ie>               <apostrophe> : "е́"
+<Multi_key> <Cyrillic_je>               <apostrophe> : "є́"
+<Multi_key> <Cyrillic_zhe>              <apostrophe> : "ж́"
+<Multi_key> <Cyrillic_ze>               <apostrophe> : "з́"
+<Multi_key> <Cyrillic_i>                <apostrophe> : "и́"
+<Multi_key> <Ukrainian_i>               <apostrophe> : "і́"
+<Multi_key> <Ukrainian_yi>              <apostrophe> : "ї́"
+<Multi_key> <Cyrillic_shorti>           <apostrophe> : "й́"
+<Multi_key> <Cyrillic_ka>               <apostrophe> : "ќ"
+<Multi_key> <Cyrillic_el>               <apostrophe> : "л́"
+<Multi_key> <Cyrillic_em>               <apostrophe> : "м́"
+<Multi_key> <Cyrillic_en>               <apostrophe> : "н́"
+<Multi_key> <Cyrillic_o>                <apostrophe> : "о́"
+<Multi_key> <Cyrillic_pe>               <apostrophe> : "п́"
+<Multi_key> <Cyrillic_er>               <apostrophe> : "р́"
+<Multi_key> <Cyrillic_es>               <apostrophe> : "с́"
+<Multi_key> <Cyrillic_te>               <apostrophe> : "т́"
+<Multi_key> <Cyrillic_u>                <apostrophe> : "у́"
+<Multi_key> <Cyrillic_ef>               <apostrophe> : "ф́"
+<Multi_key> <Cyrillic_ha>               <apostrophe> : "х́"
+<Multi_key> <Cyrillic_tse>              <apostrophe> : "ц́"
+<Multi_key> <Cyrillic_che>              <apostrophe> : "ч́"
+<Multi_key> <Cyrillic_sha>              <apostrophe> : "ш́"
+<Multi_key> <Cyrillic_shcha>            <apostrophe> : "щ́"
+<Multi_key> <Cyrillic_softsign>         <apostrophe> : "ь́"
+<Multi_key> <Cyrillic_yu>               <apostrophe> : "ю́"
+<Multi_key> <Cyrillic_ya>               <apostrophe> : "я́"
+
+# --------------------
+# Uppercase Cyrillic
+# --------------------
+<Multi_key> <Cyrillic_A>                <apostrophe> : "А́"
+<Multi_key> <Cyrillic_BE>               <apostrophe> : "Б́"
+<Multi_key> <Cyrillic_VE>               <apostrophe> : "В́"
+<Multi_key> <Cyrillic_GHE>              <apostrophe> : "Ѓ"
+<Multi_key> <Ukrainian_GHE_WITH_UPTURN> <apostrophe> : "Ґ́"
+<Multi_key> <Cyrillic_DE>               <apostrophe> : "Д́"
+<Multi_key> <Cyrillic_E>                <apostrophe> : "Е́"
+<Multi_key> <Cyrillic_JE>               <apostrophe> : "Є́"
+<Multi_key> <Cyrillic_ZHE>              <apostrophe> : "Ж́"
+<Multi_key> <Cyrillic_ZE>               <apostrophe> : "З́"
+<Multi_key> <Cyrillic_I>                <apostrophe> : "И́"
+<Multi_key> <Ukrainian_I>               <apostrophe> : "І́"
+<Multi_key> <Ukrainian_YI>              <apostrophe> : "Ї́"
+<Multi_key> <Cyrillic_SHORTI>           <apostrophe> : "Й́"
+<Multi_key> <Cyrillic_KA>               <apostrophe> : "Ќ"
+<Multi_key> <Cyrillic_EL>               <apostrophe> : "Л́"
+<Multi_key> <Cyrillic_EM>               <apostrophe> : "М́"
+<Multi_key> <Cyrillic_EN>               <apostrophe> : "Н́"
+<Multi_key> <Cyrillic_O>                <apostrophe> : "О́"
+<Multi_key> <Cyrillic_PE>               <apostrophe> : "П́"
+<Multi_key> <Cyrillic_ER>               <apostrophe> : "Р́"
+<Multi_key> <Cyrillic_ES>               <apostrophe> : "С́"
+<Multi_key> <Cyrillic_TE>               <apostrophe> : "Т́"
+<Multi_key> <Cyrillic_U>                <apostrophe> : "У́"
+<Multi_key> <Cyrillic_EF>               <apostrophe> : "Ф́"
+<Multi_key> <Cyrillic_HA>               <apostrophe> : "Х́"
+<Multi_key> <Cyrillic_TSE>              <apostrophe> : "Ц́"
+<Multi_key> <Cyrillic_CHE>              <apostrophe> : "Ч́"
+<Multi_key> <Cyrillic_SHA>              <apostrophe> : "Ш́"
+<Multi_key> <Cyrillic_SHCHA>            <apostrophe> : "Щ́"
+<Multi_key> <Cyrillic_SOFTSIGN>         <apostrophe> : "Ь́"
+<Multi_key> <Cyrillic_YU>               <apostrophe> : "Ю́"
+<Multi_key> <Cyrillic_YA>               <apostrophe> : "Я́"
+
+# --------------------
+# Ukrainian hryvnia
+# --------------------
+<Multi_key> <h> <r> : "₴"
+
+# --------------------
+# Greek lowercase
+# --------------------
+<Multi_key> <g> <a> : "α"
+<Multi_key> <g> <b> : "β"
+<Multi_key> <g> <g> : "γ"
+<Multi_key> <g> <d> : "δ"
+<Multi_key> <g> <e> : "ε"
+<Multi_key> <g> <z> : "ζ"
+<Multi_key> <g> <h> : "η"
+<Multi_key> <g> <t> : "θ"
+<Multi_key> <g> <i> : "ι"
+<Multi_key> <g> <k> : "κ"
+<Multi_key> <g> <l> : "λ"
+<Multi_key> <g> <m> : "μ"
+<Multi_key> <g> <n> : "ν"
+<Multi_key> <g> <x> : "ξ"
+<Multi_key> <g> <o> : "ο"
+<Multi_key> <g> <p> : "π"
+<Multi_key> <g> <r> : "ρ"
+<Multi_key> <g> <s> : "σ"
+<Multi_key> <g> <j> : "ς"
+<Multi_key> <g> <u> : "υ"
+<Multi_key> <g> <f> : "φ"
+<Multi_key> <g> <c> : "χ"
+<Multi_key> <g> <q> : "ψ"
+<Multi_key> <g> <w> : "ω"
+
+# --------------------
+# Greek uppercase
+# --------------------
+<Multi_key> <g> <A> : "Α"
+<Multi_key> <g> <B> : "Β"
+<Multi_key> <g> <G> : "Γ"
+<Multi_key> <g> <D> : "Δ"
+<Multi_key> <g> <E> : "Ε"
+<Multi_key> <g> <Z> : "Ζ"
+<Multi_key> <g> <H> : "Η"
+<Multi_key> <g> <T> : "Θ"
+<Multi_key> <g> <I> : "Ι"
+<Multi_key> <g> <K> : "Κ"
+<Multi_key> <g> <L> : "Λ"
+<Multi_key> <g> <M> : "Μ"
+<Multi_key> <g> <N> : "Ν"
+<Multi_key> <g> <X> : "Ξ"
+<Multi_key> <g> <O> : "Ο"
+<Multi_key> <g> <P> : "Π"
+<Multi_key> <g> <R> : "Ρ"
+<Multi_key> <g> <S> : "Σ"
+<Multi_key> <g> <U> : "Υ"
+<Multi_key> <g> <F> : "Φ"
+<Multi_key> <g> <C> : "Χ"
+<Multi_key> <g> <Q> : "Ψ"
+<Multi_key> <g> <W> : "Ω"
+
+# --------------------
+# Invisible characters
+# --------------------
+<Multi_key> <z> <s> : "​"
+
+# --------------------
+# Lotta math
+# --------------------
+<Multi_key> <less> <exclam> <greater>           : "≸"  U2278
+<Multi_key> <plus> <less>                       : "≪"  U226A
+<Multi_key> <plus> <greater>                    : "≫"  U226B
+<Multi_key> <3> <greater>                       : "⋙"  U22D9
+<Multi_key> <3> <less>                          : "⋘"  U22D8
+<Multi_key> <n> <i>                             : "∋"  U220B
+<Multi_key> <slash> <n> <i>                     : "∌"  U220C
+<Multi_key> <equal> <question>                  : "≟"  U225f
+<Multi_key> <equal> <D> <e> <f>                 : "≝"  U225D
+<Multi_key> <equal> <equal>                     : "≡"  U2261
+<Multi_key> <colon> <equal>                     : "≔"  U2254
+<Multi_key> <equal> <colon>                     : "≕"  U2255
+<Multi_key> <equal> <bar> <equal>               : "≢"  U2262
+<Multi_key> <minus> <plus>                      : "∓"  U2213    # INTENTIONAL CONFLICT
+<Multi_key> <s> <q>                             : "√"  U221A
+<Multi_key> <3> <s> <q>                         : "∛"  U221B
+<Multi_key> <4> <s> <q>                         : "∜"  U221C
+<Multi_key> <slash> <backslash>                 : "∧"  U2227
+<Multi_key> <backslash> <slash>                 : "∨"  U2228
+<Multi_key> <backslash> <underscore> <slash>    : "⊻"  U22BB
+<Multi_key> <asterisk> <o>                      : "∘"  U2218
+<Multi_key> <asterisk> <x>                      : "⨯"  U2A2F
+<Multi_key> <asterisk> <period>                 : "⋅"  U22C5
+<Multi_key> <0> <slash>                         : "∅"  U2205
+<Multi_key> <slash> <0>                         : "∅"  U2205
+<Multi_key> <less> <E>                          : "∃"  U2203    # INTENTIONAL CONFLICT
+<Multi_key> <exclam> <less> <E> <E>             : "∄"  U2204
+<Multi_key> <A> <A>                             : "∀"  U2200    # INTENTIONAL CONFLICT
+<Multi_key> <Q> <E> <D>                         : "∎"  U220E
+<Multi_key> <a> <l> <e> <f>                     : "ℵ"  U2135
+<Multi_key> <KP_Multiply> <KP_Multiply>         : "∗"  U2217
+<Multi_key> <parenleft> <plus> <parenright>     : "⊕"  U2295
+<Multi_key> <parenleft> <parenright> <minus>    : "⊖"  U2296
+<Multi_key> <parenleft> <x> <x> <parenright>    : "⊗"  U2297
+<Multi_key> <parenleft> <slash> <parenright>    : "⊘"  U2298
+<Multi_key> <parenleft> <asterisk> <parenright> : "⊛"  U229B
+<Multi_key> <parenright> <underscore>           : "⟌"  U27CC
+<Multi_key> <period> <quotedbl>                 : "∴"  U2234
+<Multi_key> <quotedbl> <period>                 : "∵"  U2235
+<Multi_key> <s> <u> <m>                         : "∑"  U2211
+<Multi_key> <i> <n> <t>                         : "∫"  U222B
+<Multi_key> <u> <i> <n> <t>                     : "⨛"  U2A1B
+<Multi_key> <l> <i> <n> <t>                     : "⨜"  U2A1C
+<Multi_key> <i> <i> <n> <t>                     : "∬"  U222C
+<Multi_key> <i> <i> <i> <n> <t>                 : "∭"  U222D
+<Multi_key> <i> <i> <i> <i> <n> <t>             : "⨌"  U2A0C
+<Multi_key> <o> <i> <n> <t>                     : "∮"  U222E
+<Multi_key> <p> <i> <n> <t>                     : "⨕"  U2a15
+<Multi_key> <c> <P> <i> <n> <t>                 : "⨓"  U2A13
+<Multi_key> <o> <i> <i> <n> <t>                 : "∯"  U222F
+<Multi_key> <o> <i> <i> <i> <n> <t>             : "∰"  U2230
+<Multi_key> <g> <i> <n> <t>                     : "⨘"  U2A18
+<Multi_key> <s> <i> <n> <t>                     : "⨋"  U2A0B
+<Multi_key> <d> <e> <l>                         : "∇"  U2207
+<Multi_key> <p> <a> <r> <t>                     : "∂"  U2202
+<Multi_key> <asciicircum> <greater>             : "⃗"   U20D7
+<Multi_key> <bar> <P>                           : "ℙ"  U2119
+<Multi_key> <bar> <H>                           : "ℍ"  U210D
+<Multi_key> <bar> <e>                           : "ⅇ"  U2147
+<Multi_key> <bar> <i>                           : "ⅈ"  U2148
+<Multi_key> <bar> <j>                           : "ⅉ"  U2149
+<Multi_key> <bar> <asterisk> <p>                : "ℼ"  U213C
+<Multi_key> <bar> <asterisk> <P>                : "ℿ"  U213F
+<Multi_key> <bar> <asterisk> <S>                : "⅀"  U2140
+
+# --------------------
+# Subscript letters
+# --------------------
+<Multi_key> <underscore> <i>        :  "ᵢ"  U1D62    # INTENTIONAL CONFLICT
+<Multi_key> <underscore> <u>        :  "ᵤ"  U1D64    # INTENTIONAL CONFLICT
+<Multi_key> <underscore> <o>        :  "ₒ"  U2092    # INTENTIONAL CONFLICT
+<Multi_key> <underscore> <x>        :  "ₓ"  U2093
+<Multi_key> <underscore> <j>        :  "ⱼ"  U2C7C
+<Multi_key> <underscore> <k>        :  "ₖ"  U2096
+<Multi_key> <underscore> <m>        :  "ₘ"  U2098
+<Multi_key> <underscore> <n>        :  "ₙ"  U2099
+<Multi_key> <underscore> <minus>    :  "₋"  U208B
