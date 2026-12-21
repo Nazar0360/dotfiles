@@ -102,7 +102,9 @@ if [[ "$_zsh_os_family" == debian ]] && busctl --user status "$DBUS_SERVICE" &>/
     alias layout-dump-array="gdbus call --session --dest $DBUS_SERVICE --object-path $DBUS_PATH --method $DBUS_INTERFACE.DumpArray"
     alias layout-dump-string="gdbus call --session --dest $DBUS_SERVICE --object-path $DBUS_PATH --method $DBUS_INTERFACE.DumpString"
     alias layout-dump-json="gdbus call --session --dest $DBUS_SERVICE --object-path $DBUS_PATH --method $DBUS_INTERFACE.DumpJSON"
-    alias layout-getnumlayouts="gdbus call --session --dest $DBUS_SERVICE --object-path $DBUS_PATH --method $DBUS_INTERFACE.GetNumLayouts"
+    alias layout-get-count="gdbus call --session --dest $DBUS_SERVICE --object-path $DBUS_PATH --method $DBUS_INTERFACE.GetCount"
+    alias layout-get-current="gdbus call --session --dest $DBUS_SERVICE --object-path $DBUS_PATH --method $DBUS_INTERFACE.GetCurrent"
+    alias layout-get-current-index="gdbus call --session --dest $DBUS_SERVICE --object-path $DBUS_PATH --method $DBUS_INTERFACE.GetCurrentIndex"
 fi
 
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
