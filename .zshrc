@@ -17,6 +17,11 @@ case "$_zsh_os_ids" in
     *)                         _zsh_os_family="other" ;;
 esac
 
+fpath=(~/.local/share/zsh/site-functions $fpath)
+
+autoload -Uz compinit
+compinit
+
 # Path to your Oh My Zsh installation.
 export ZSH="$HOME/.oh-my-zsh"
 
