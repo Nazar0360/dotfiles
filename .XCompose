@@ -234,3 +234,13 @@ include "%L"
 <Multi_key> <underscore> <m>        :  "ₘ"  U2098
 <Multi_key> <underscore> <n>        :  "ₙ"  U2099
 <Multi_key> <underscore> <minus>    :  "₋"  U208B
+
+# --------------------
+# Drooling cats
+# --------------------
+<Multi_key> <o> <q>         : "°q∘"
+<Multi_key> <o> <p>         : "°p∘"
+<Multi_key> <O> <q>         : "°q°"
+<Multi_key> <O> <p>         : "°p°"
+<Multi_key> <asterisk> <q>  : "•q•"
+<Multi_key> <asterisk> <p>  : "•p•"
