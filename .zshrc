@@ -89,17 +89,18 @@ if [[ -f "$HOME/Dev/global_venv/bin/activate" ]]; then
 fi
 
 # Custom LayoutBridge
-if [[ "$_zsh_os_family" == debian ]] && busctl --user status org.nazar0360.LayoutBridge &>/dev/null; then
-    DBUS_SERVICE="org.nazar0360.LayoutBridge"
-    DBUS_PATH="/org/nazar0360/LayoutBridge"
-
-    alias layout-switch="gdbus call --session --dest $DBUS_SERVICE --object-path $DBUS_PATH --method $DBUS_SERVICE.Switch"
-    alias layout-switch-index="gdbus call --session --dest $DBUS_SERVICE --object-path $DBUS_PATH --method $DBUS_SERVICE.SwitchIndex"
-    alias layout-next="gdbus call --session --dest $DBUS_SERVICE --object-path $DBUS_PATH --method $DBUS_SERVICE.SwitchNext"
-    alias layout-prev="gdbus call --session --dest $DBUS_SERVICE --object-path $DBUS_PATH --method $DBUS_SERVICE.SwitchPrev"
-    alias layout-dump-array="gdbus call --session --dest $DBUS_SERVICE --object-path $DBUS_PATH --method $DBUS_SERVICE.DumpArray"
-    alias layout-dump-string="gdbus call --session --dest $DBUS_SERVICE --object-path $DBUS_PATH --method $DBUS_SERVICE.DumpString"
-    alias layout-dump-json="gdbus call --session --dest $DBUS_SERVICE --object-path $DBUS_PATH --method $DBUS_SERVICE.DumpJSON"
+DBUS_SERVICE="org.nazar0360.LayoutBridge"
+DBUS_PATH="/org/nazar0360/LayoutBridge"
+DBUS_INTERFACE="org.nazar0360.LayoutBridge"
+if [[ "$_zsh_os_family" == debian ]] && busctl --user status "$DBUS_SERVICE" &>/dev/null; then
+    alias layout-switch="gdbus call --session --dest $DBUS_SERVICE --object-path $DBUS_PATH --method $DBUS_INTERFACE.Switch"
+    alias layout-switch-index="gdbus call --session --dest $DBUS_SERVICE --object-path $DBUS_PATH --method $DBUS_INTERFACE.SwitchIndex"
+    alias layout-next="gdbus call --session --dest $DBUS_SERVICE --object-path $DBUS_PATH --method $DBUS_INTERFACE.SwitchNext"
+    alias layout-prev="gdbus call --session --dest $DBUS_SERVICE --object-path $DBUS_PATH --method $DBUS_INTERFACE.SwitchPrev"
+    alias layout-dump-array="gdbus call --session --dest $DBUS_SERVICE --object-path $DBUS_PATH --method $DBUS_INTERFACE.DumpArray"
+    alias layout-dump-string="gdbus call --session --dest $DBUS_SERVICE --object-path $DBUS_PATH --method $DBUS_INTERFACE.DumpString"
+    alias layout-dump-json="gdbus call --session --dest $DBUS_SERVICE --object-path $DBUS_PATH --method $DBUS_INTERFACE.DumpJSON"
+    alias layout-getnumlayouts="gdbus call --session --dest $DBUS_SERVICE --object-path $DBUS_PATH --method $DBUS_INTERFACE.GetNumLayouts"
 fi
 
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
