@@ -84,8 +84,9 @@ fi
 alias vi="nvim"
 alias cls="echo -ne '\\033c'"
 
-if [[ -f "$HOME/Dev/global_venv/bin/activate" ]]; then
-    source "$HOME/Dev/global_venv/bin/activate"
+VENV_PATH="$HOME/Dev/global_venv/bin/activate"
+if [[ -f "$VENV_PATH" ]]; then
+    source "$VENV_PATH"
 fi
 
 # Custom LayoutBridge
