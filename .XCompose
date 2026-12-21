@@ -143,6 +143,11 @@ include "%L"
 # --------------------
 # Lotta math symbols
 # --------------------
+<Multi_key> <asciicircum> <v>                   : "↕"  U2195
+<Multi_key> <less> <greater>                    : "↔"  U2194    # INTENTIONAL CONFLICT
+<Multi_key> <bar> <less> <greater>              : "↮"  U21AE
+<Multi_key> <bar> <less> <minus>                : "↚"  U219A
+<Multi_key> <bar> <minus> <greater>             : "↛"  U219B
 <Multi_key> <less> <exclam> <greater>           : "≸"  U2278
 <Multi_key> <plus> <less>                       : "≪"  U226A
 <Multi_key> <plus> <greater>                    : "≫"  U226B
