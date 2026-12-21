@@ -65,7 +65,8 @@ for _zsh_dir in \
     "$HOME/.npm-global/bin" \
     "/opt/nvim-linux-x86_64/bin" \
     "$HOME/.local/kitty.app/bin" \
-    "$HOME/.fzf/bin"
+    "$HOME/.fzf/bin" \
+    "$HOME/.local/bin/scripts"
 do
     [[ -d "$_zsh_dir" ]] && path=("$_zsh_dir" $path)
 done
